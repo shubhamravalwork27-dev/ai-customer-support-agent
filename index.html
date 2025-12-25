@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Support Chat</title>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+  <body>
+    <div id="app">
+      <div class="chat-container">
+        <header class="chat-header">
+          <div class="header-content">
+            <h1>Customer Support</h1>
+            <p>How can we help you today?</p>
+          </div>
+        </header>
+
+        <div class="chat-messages" id="chatMessages">
+          <div class="welcome-message">
+            <div class="welcome-icon">💬</div>
+            <h2>Welcome to Customer Support</h2>
+            <p>Ask me anything about your orders, products, or any issues you're experiencing.</p>
+          </div>
+        </div>
+
+        <div class="chat-input-container">
+          <div class="input-wrapper">
+            <textarea
+              id="messageInput"
+              placeholder="Type your message here..."
+              rows="1"
+            ></textarea>
+            <button id="sendButton" class="send-button" aria-label="Send message">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M2 10L18 2L12 18L10 11L2 10Z" fill="currentColor"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
